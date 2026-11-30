@@ -1,0 +1,5 @@
+Per pubblicare su GitHub Pages:
+1. Carica index.html nella cartella principale del repository.
+2. Carica anche tutta la cartella icons, senza rinominare i file.
+3. Attiva GitHub Pages dalle impostazioni del repository (branch principale, cartella root).
+4. Apri l'indirizzo https del sito in Safari su iPhone/iPad e scegli Condividi > Aggiungi alla schermata Home.
